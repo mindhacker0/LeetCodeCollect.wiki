@@ -1,1 +1,1 @@
-sss[xxxx](#jjjc)
+sss[xxxx](./jjjc.md)
